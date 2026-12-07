@@ -1,0 +1,362 @@
+[
+  {
+    "requirement_id": "AUTH-01",
+    "domain": "authentication/access control",
+    "user_story": "As a registered user, I want to reset a forgotten password so I can regain access.",
+    "acceptance_criteria": [
+      "A reset link is sent only to a registered email address.",
+      "The reset link expires after 30 minutes.",
+      "A successfully used link cannot be reused."
+    ],
+    "source": "synthetic",
+    "dataset_version": "0.1"
+  },
+  {
+    "requirement_id": "FORM-01",
+    "domain": "forms/data validation",
+    "user_story": "As a user, I want required form fields validated before submission so incomplete records are not saved.",
+    "acceptance_criteria": [
+      "Required fields are visibly identified.",
+      "Submission is blocked when a required field is blank.",
+      "A validation message identifies each missing required field."
+    ],
+    "source": "synthetic",
+    "dataset_version": "0.1"
+  },
+  {
+    "requirement_id": "SEARCH-01",
+    "domain": "search/filtering",
+    "user_story": "As a user, I want to filter search results by status so I can focus on relevant records.",
+    "acceptance_criteria": [
+      "The status filter lists supported statuses.",
+      "Selecting a status returns only records with that status.",
+      "Clearing the filter restores the unfiltered result set."
+    ],
+    "source": "synthetic",
+    "dataset_version": "0.1"
+  },
+  {
+    "requirement_id": "REQ-001",
+    "domain": "authentication/access control",
+    "user_story": "As a user, I want account lockout to work as specified.",
+    "acceptance_criteria": [
+      "After five failed logins, lock the account for fifteen minutes.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-002",
+    "domain": "authentication/access control",
+    "user_story": "As a user, I want session timeout to work as specified.",
+    "acceptance_criteria": [
+      "End a session after twenty minutes of inactivity.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-003",
+    "domain": "authentication/access control",
+    "user_story": "As a user, I want two-factor challenge to work as specified.",
+    "acceptance_criteria": [
+      "Require a one-time code when a user signs in from a new device.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-004",
+    "domain": "authentication/access control",
+    "user_story": "As a user, I want role access to work as specified.",
+    "acceptance_criteria": [
+      "Allow administrators to view the audit page but deny standard users.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-005",
+    "domain": "account/profile management",
+    "user_story": "As a user, I want profile update to work as specified.",
+    "acceptance_criteria": [
+      "Allow a user to update their display name.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-006",
+    "domain": "account/profile management",
+    "user_story": "As a user, I want email change to work as specified.",
+    "acceptance_criteria": [
+      "Require confirmation before changing an email address.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-007",
+    "domain": "account/profile management",
+    "user_story": "As a user, I want delete profile to work as specified.",
+    "acceptance_criteria": [
+      "Ask for confirmation before deleting an account.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-008",
+    "domain": "account/profile management",
+    "user_story": "As a user, I want password update to work as specified.",
+    "acceptance_criteria": [
+      "Require the current password before accepting a new password.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-009",
+    "domain": "account/profile management",
+    "user_story": "As a user, I want notification preferences to work as specified.",
+    "acceptance_criteria": [
+      "Allow users to save email notification preferences.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-010",
+    "domain": "forms/data validation",
+    "user_story": "As a user, I want numeric range to work as specified.",
+    "acceptance_criteria": [
+      "Reject an age below 18 or above 120.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-011",
+    "domain": "forms/data validation",
+    "user_story": "As a user, I want email format to work as specified.",
+    "acceptance_criteria": [
+      "Reject an email without an at sign.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-012",
+    "domain": "forms/data validation",
+    "user_story": "As a user, I want required attachments to work as specified.",
+    "acceptance_criteria": [
+      "Require a PDF attachment before submission.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-013",
+    "domain": "forms/data validation",
+    "user_story": "As a user, I want duplicate submission to work as specified.",
+    "acceptance_criteria": [
+      "Prevent the same form from being submitted twice.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-014",
+    "domain": "search/filtering",
+    "user_story": "As a user, I want sort order to work as specified.",
+    "acceptance_criteria": [
+      "Allow sorting results by newest first.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-015",
+    "domain": "search/filtering",
+    "user_story": "As a user, I want no results to work as specified.",
+    "acceptance_criteria": [
+      "Show a clear empty state when no records match.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-016",
+    "domain": "search/filtering",
+    "user_story": "As a user, I want pagination to work as specified.",
+    "acceptance_criteria": [
+      "Display ten results per page.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-017",
+    "domain": "search/filtering",
+    "user_story": "As a user, I want combined filters to work as specified.",
+    "acceptance_criteria": [
+      "Apply status and date filters together.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-018",
+    "domain": "transactional workflows",
+    "user_story": "As a user, I want cart quantity to work as specified.",
+    "acceptance_criteria": [
+      "Reject a cart quantity below one.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-019",
+    "domain": "transactional workflows",
+    "user_story": "As a user, I want checkout total to work as specified.",
+    "acceptance_criteria": [
+      "Show item subtotal and tax before checkout.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-020",
+    "domain": "transactional workflows",
+    "user_story": "As a user, I want payment decline to work as specified.",
+    "acceptance_criteria": [
+      "Do not create an order when payment is declined.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-021",
+    "domain": "transactional workflows",
+    "user_story": "As a user, I want order cancellation to work as specified.",
+    "acceptance_criteria": [
+      "Allow cancellation before shipment.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-022",
+    "domain": "transactional workflows",
+    "user_story": "As a user, I want refund request to work as specified.",
+    "acceptance_criteria": [
+      "Allow refunds within thirty days.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-023",
+    "domain": "notifications/workflow state changes",
+    "user_story": "As a user, I want email confirmation to work as specified.",
+    "acceptance_criteria": [
+      "Send a confirmation after a successful order.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-024",
+    "domain": "notifications/workflow state changes",
+    "user_story": "As a user, I want status change to work as specified.",
+    "acceptance_criteria": [
+      "Notify the owner when a ticket is resolved.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-025",
+    "domain": "notifications/workflow state changes",
+    "user_story": "As a user, I want notification opt-out to work as specified.",
+    "acceptance_criteria": [
+      "Do not send promotional emails to opted-out users.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-026",
+    "domain": "notifications/workflow state changes",
+    "user_story": "As a user, I want approval workflow to work as specified.",
+    "acceptance_criteria": [
+      "Require manager approval before a request becomes active.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  },
+  {
+    "requirement_id": "REQ-027",
+    "domain": "notifications/workflow state changes",
+    "user_story": "As a user, I want reminder scheduling to work as specified.",
+    "acceptance_criteria": [
+      "Send a reminder one day before a deadline.",
+      "The interface provides a visible result for success or rejection.",
+      "Invalid or unauthorized requests do not change stored state."
+    ],
+    "source": "synthetic_draft_not_reviewed",
+    "dataset_version": "0.3-draft"
+  }
+]

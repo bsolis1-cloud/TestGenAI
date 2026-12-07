@@ -1,0 +1,38 @@
+[
+  {
+    "requirement_id": "AUTH-01",
+    "domain": "authentication/access control",
+    "user_story": "As a registered user, I want to reset a forgotten password so I can regain access.",
+    "acceptance_criteria": [
+      "A reset link is sent only to a registered email address.",
+      "The reset link expires after 30 minutes.",
+      "A successfully used link cannot be reused."
+    ],
+    "source": "synthetic",
+    "dataset_version": "0.1"
+  },
+  {
+    "requirement_id": "FORM-01",
+    "domain": "forms/data validation",
+    "user_story": "As a user, I want required form fields validated before submission so incomplete records are not saved.",
+    "acceptance_criteria": [
+      "Required fields are visibly identified.",
+      "Submission is blocked when a required field is blank.",
+      "A validation message identifies each missing required field."
+    ],
+    "source": "synthetic",
+    "dataset_version": "0.1"
+  },
+  {
+    "requirement_id": "SEARCH-01",
+    "domain": "search/filtering",
+    "user_story": "As a user, I want to filter search results by status so I can focus on relevant records.",
+    "acceptance_criteria": [
+      "The status filter lists supported statuses.",
+      "Selecting a status returns only records with that status.",
+      "Clearing the filter restores the unfiltered result set."
+    ],
+    "source": "synthetic",
+    "dataset_version": "0.1"
+  }
+]
