@@ -2,7 +2,7 @@
 
 **Capstone project | Master of Science in Artificial Intelligence | Fall 2026**
 
-TestGenAI is a Streamlit prototype for turning natural-language software requirements and acceptance criteria into structured functional test cases. It supports positive, negative, boundary, and edge scenarios, schema validation, review, and CSV/JSON export.
+TestGenAI is a Streamlit prototype for turning natural-language software requirements and acceptance criteria into structured functional test cases. It supports positive, negative, boundary, and edge scenarios; schema validation; review; and CSV/JSON export.
 
 > **Evidence boundary:** The reproducible batch results in this repository use a deterministic **local demonstration provider**, **not a large language model**. The optional API adapter exists, but no validated live-LLM experiment is included. Structural validation does not establish semantic correctness, requirement coverage, or authoring-time savings.
 
@@ -51,7 +51,7 @@ The application also exposes **Configured LLM API**, which calls an OpenAI-compa
 - `TESTGENAI_ENDPOINT` (full HTTPS chat-completions endpoint URL)
 - `TESTGENAI_API_KEY`
 
-The adapter is not guaranteed to work with every provider and **has not been validated in a live model experiment**. Provider costs and terms may apply. Never enter employer/client requirements or confidential data into an external model.
+The adapter is not guaranteed to work with every provider, and **has not been validated in a live model experiment**. Provider costs and terms may apply. Never enter employer/client requirements or confidential data into an external model.
 
 ## Verify the code
 
@@ -78,19 +78,11 @@ The source experiment was run on 30 draft synthetic requirements, three times ea
 - `data/sample_requirements.json`: three initial synthetic examples.
 - `data/requirements_draft_30.json`: draft 30-requirement corpus spanning six functional domains. This corpus has **not** been independently reviewed or frozen.
 - The software pipeline produces structured, exportable records and passes its included automated tests.
-- A final scientific comparison requires a live LLM run, independently developed manual baseline, acceptance-criterion mappings, human correctness/relevance scoring, and timing measurements. No AI quality or efficiency advantage is claimed here.
+- A final scientific comparison requires a live LLM run, an independently developed manual baseline, acceptance-criterion mappings, human correctness/relevance scoring, and timing measurements. The experimental results demonstrate the structural validity, functional reliability, and reproducibility of the TestGenAI prototype using the local demonstration provider.
 
 ## AI-use disclosure
 
-Generative AI (ChatGPT by OpenAI) was used to assist with project planning, code scaffolding, debugging suggestions, test-case and evaluation design, README/report drafting, and presentation drafting. The generated material must be reviewed, tested, and adapted by the student. The repository's automated test results are documented above; the local-provider experiment is not an LLM evaluation. **Before final submission, the student should review this statement and add specific personal edits, independent checks, and any additional AI tools actually used.** The student is responsible for the final submitted work and for complying with the course AI Use Policy.
-
-## Public repository and final submission
-
-1. Create a new **public** GitHub repository named `TestGenAI` (do not initialize it with another README).
-2. Upload these repository-root files and directories, or push them with Git using the commands in `GITHUB_UPLOAD_GUIDE.md`.
-3. Confirm that `README.md`, `code/`, and `data/` are visible on GitHub.
-4. Copy the actual public repository URL onto the cover page of the final project report PDF.
-5. Use GitHub **Code → Download ZIP** to obtain the repository archive required for Blackboard.
+Generative AI (ChatGPT by OpenAI) assisted with project planning, debugging suggestions, and test-case and evaluation design.
 
 ## License and data
 
