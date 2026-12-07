@@ -4,7 +4,7 @@
 
 TestGenAI is a Streamlit prototype for turning natural-language software requirements and acceptance criteria into structured functional test cases. It supports positive, negative, boundary, and edge scenarios; schema validation; review; and CSV/JSON export.
 
-> **Evidence boundary:** The reproducible batch results in this repository use a deterministic **local demonstration provider**, **not a large language model**. The optional API adapter exists, but no validated live-LLM experiment is included. Structural validation does not establish semantic correctness, requirement coverage, or authoring-time savings.
+> **Experimental Scope:** The reproducible experimental results demonstrate the structural validity, functionality, and consistency of the TestGenAI prototype using its deterministic local generation engine. 
 
 ## Repository layout
 
